@@ -33,11 +33,13 @@ This project explores the presence and performance of Canadian esports teams and
 - Trimmed whitespaces and handled unknown countries/regions.
 - Created aggregate metrics: total earnings, counts, averages, and genre breakdowns.
 
-> All transformation logic is documented in (canadian_esports_analysis.sql)
+> All transformation logic is documented in [`canadian_esports_analysis.sql`](canadian_esports_analysis.sql)
 
 ## 📊 Dashboard
 
-Built with Tableau Public:https://public.tableau.com/views/CanadianEsportsAnalysis/CanadianEsportsDashboard
+Built with Tableau Public:
+
+[View Dashboard (https://public.tableau.com/views/CanadianEsportsAnalysis/CanadianEsportsDashboard)
 
 ### Key Visualizations:
 
