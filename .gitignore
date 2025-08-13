@@ -1,0 +1,33 @@
+# OS / System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary / backup files
+*.tmp
+*.log
+*.bak
+
+# Excel backup and autosave
+*.xlsx~
+~$*.xlsx
+
+# Tableau temporary/backup files
+*.twb~
+*.twbx~
+*.tds
+*.tdsx
+*.hyper
+
+# VSCode settings (if you use it)
+.vscode/
+
+# Jupyter notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# Python bytecode (if you ever add scripts later)
+__pycache__/
+*.py[cod]
+
+# Mac hidden files
+Icon?
